@@ -10,37 +10,6 @@ Dark industrial aesthetic, fully responsive.
 - Vanilla CSS (no CSS framework — all custom)
 - Google Fonts: Bebas Neue, Barlow Condensed, Barlow
 
-## Getting Started
-
-```bash
-npm install
-npm start
-```
-
-Open [http://localhost:3000](http://localhost:3000)
-
-## Project Structure
-
-```
-src/
-├── components/
-│   ├── layout/          # Navbar, Footer, Cart drawer
-│   ├── sections/        # Page sections (Hero, FeaturedProducts, etc.)
-│   └── ui/              # Reusable UI pieces (ProductCard)
-├── data/
-│   └── index.js         # All fake product & brand data
-├── hooks/
-│   └── useCart.js       # Cart state via Context + useReducer
-├── pages/
-│   ├── HomePage.jsx
-│   ├── ShopPage.jsx
-│   ├── ProductPage.jsx
-│   ├── CollectionsPage.jsx
-│   ├── AboutPage.jsx
-│   └── NotFoundPage.jsx
-└── styles/
-    └── globals.css      # CSS variables, reset, base styles
-```
 
 ## Features
 
@@ -54,8 +23,3 @@ src/
 - Slide-in cart drawer
 - Mobile hamburger menu
 
-## Customization
-
-- Edit `src/data/index.js` to change brand name, products, pricing, categories
-- Colors live in `src/styles/globals.css` under `:root`
-- All prices in Philippine Peso (₱)
