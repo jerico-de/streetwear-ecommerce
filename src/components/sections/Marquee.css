@@ -1,0 +1,36 @@
+.marquee-strip {
+  overflow: hidden;
+  border-top: 1px solid var(--ash);
+  border-bottom: 1px solid var(--ash);
+  background: var(--steel);
+  padding: 12px 0;
+}
+
+.marquee-track {
+  display: flex;
+  white-space: nowrap;
+  animation: marquee 30s linear infinite;
+  width: max-content;
+}
+
+.marquee-item {
+  font-family: var(--font-condensed);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--silver);
+  padding: 0 20px;
+}
+
+.marquee-dot {
+  color: var(--rust);
+  font-size: 0.4rem;
+  vertical-align: middle;
+  margin-left: 20px;
+}
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-33.33%); }
+}

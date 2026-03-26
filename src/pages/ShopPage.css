@@ -1,0 +1,120 @@
+.shop-page {
+  padding-top: var(--nav-h);
+}
+
+.shop-page__hero {
+  padding: 60px 0 40px;
+  border-bottom: 1px solid var(--ash);
+}
+
+.shop-page__eyebrow {
+  font-family: var(--font-condensed);
+  font-size: 0.65rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--rust);
+  margin-bottom: 10px;
+}
+
+.shop-page__title {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 6vw, 5rem);
+  letter-spacing: 0.08em;
+  color: var(--white);
+}
+
+.shop-page__toolbar {
+  padding: 28px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  border-bottom: 1px solid var(--ash);
+  margin-bottom: 40px;
+}
+
+.shop-page__filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.filter-btn {
+  font-family: var(--font-condensed);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  padding: 8px 18px;
+  border: 1px solid var(--ash);
+  color: var(--concrete);
+  transition: all 0.2s;
+}
+
+.filter-btn:hover {
+  border-color: var(--silver);
+  color: var(--off-white);
+}
+
+.filter-btn.active {
+  background: var(--off-white);
+  border-color: var(--off-white);
+  color: var(--black);
+}
+
+.shop-page__sort-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.shop-page__count {
+  font-family: var(--font-condensed);
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--smoke);
+}
+
+.sort-select {
+  background: var(--iron);
+  border: 1px solid var(--ash);
+  color: var(--silver);
+  font-family: var(--font-condensed);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  padding: 8px 14px;
+  appearance: none;
+  cursor: pointer;
+  outline: none;
+  transition: border-color 0.2s;
+}
+.sort-select:hover { border-color: var(--silver); }
+
+.shop-page__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  padding-bottom: 80px;
+}
+
+.shop-page__empty {
+  padding: 80px 0;
+  text-align: center;
+  font-family: var(--font-condensed);
+  font-size: 0.85rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--smoke);
+}
+
+@media (max-width: 1100px) {
+  .shop-page__grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (max-width: 768px) {
+  .shop-page__grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+}
+
+@media (max-width: 480px) {
+  .shop-page__grid { grid-template-columns: repeat(2, 1fr); gap: 8px; }
+}
