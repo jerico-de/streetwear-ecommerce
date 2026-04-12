@@ -42,7 +42,7 @@ export default function AboutPage() {
 
         <div className="about-story__image">
           <img
-            src="https://scontent.fmnl13-4.fna.fbcdn.net/v/t51.82787-15/574789036_18536674165063688_7492216917721337933_n.jpg?stp=dst-jpegr_tt6&_nc_cat=107&ccb=1-7&_nc_sid=13d280&_nc_ohc=g4YS_s9NJcoQ7kNvwEtEWaW&_nc_oc=Adq8m3y_PzzanOFpadKVeBK0oGOtnKuGWarczEq0gqsDFP2085ulb1A0WVvEmEQlkIM&_nc_zt=23&se=-1&_nc_ht=scontent.fmnl13-4.fna&_nc_gid=Y0otaFnpcw83-kK01PrjCw&_nc_ss=7a30f&oh=00_AfzqNg9_i_7utX-Do5GRKDTcC4oeXDhwuAyIFSMPWWMTeA&oe=69CA9B40"
+            src="./assets/hero.png"
             alt="Studio"
           />
         </div>
